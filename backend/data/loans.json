@@ -1,0 +1,79 @@
+[
+  {
+    "id": "loan-001",
+    "loan_name": "PM MUDRA Yojana (Micro Units Development & Refinance Agency)",
+    "description": "Collateral-free loans up to ₹10 Lakhs provided to non-farm non-corporate micro and small enterprises for manufacturing trading and services.",
+    "eligibility": "Small business owners artisans shopkeepers fruit vendors or micro-entrepreneurs aged 18 and above.",
+    "income_limit": 1000000,
+    "occupation": "Self-Employed / Business / Artisan / Vendor",
+    "state": "All India",
+    "benefits": "Collateral-free loans in 3 categories: Shishu (up to ₹50k) Kishor (₹50k to ₹5L) Tarun (₹5L to ₹10L) with low interest rates.",
+    "required_documents": [
+      "Identity Proof",
+      "Address Proof",
+      "Business Plan / Proof of Establishment",
+      "Bank Statement for last 6 months"
+    ],
+    "application_url": "https://mudra.org.in",
+    "interest_rate": "8.50% - 11.50% p.a.",
+    "max_amount": "₹10"
+  },
+  {
+    "id": "loan-002",
+    "loan_name": "PM Vidya Lakshmi Higher Education Loan Portal",
+    "description": "Single-window portal for students seeking educational loans provided by public and private sector banks with government interest subvention.",
+    "eligibility": "Indian nationals who have secured admission to higher education technical/professional courses in India or abroad through entrance test/merit.",
+    "income_limit": 450000,
+    "occupation": "Student",
+    "state": "All India",
+    "benefits": "Education loan up to ₹7.5 Lakhs without third-party guarantee or collateral. Interest subsidy during moratorium period for low-income families.",
+    "required_documents": [
+      "Admission Offer Letter",
+      "Fee Structure",
+      "Class 10/12/Degree Marksheets",
+      "Co-borrower Income Proof",
+      "Aadhaar Card"
+    ],
+    "application_url": "https://vidyalakshmi.co.in",
+    "interest_rate": "7.95% - 9.85% p.a.",
+    "max_amount": "₹20"
+  },
+  {
+    "id": "loan-003",
+    "loan_name": "Stand-Up India Scheme for SC/ST and Women Entrepreneurs",
+    "description": "Bank loans between ₹10 Lakhs and ₹1 Crore to at least one Scheduled Caste (SC) or Scheduled Tribe (ST) borrower and at least one woman borrower per bank branch for setting up a greenfield enterprise.",
+    "eligibility": "SC/ST and/or woman entrepreneurs above 18 years of age looking to establish manufacturing services trading or agriculture-allied enterprises.",
+    "income_limit": 1500000,
+    "occupation": "Entrepreneur / Woman Business Owner / SC-ST Businessman",
+    "state": "All India",
+    "benefits": "Composite loan (inclusive of term loan and working capital) between ₹10 Lakhs and ₹1 Crore with tenure up to 7 years.",
+    "required_documents": [
+      "Identity & Address Proof",
+      "Category Certificate (SC/ST)",
+      "Project Report",
+      "Pan Card",
+      "Company Incorporation Proof"
+    ],
+    "application_url": "https://standupmitra.in",
+    "interest_rate": "Base Rate (MCLR) + 3%",
+    "max_amount": "₹100"
+  },
+  {
+    "id": "loan-004",
+    "loan_name": "Kisan Credit Card (KCC) Scheme",
+    "description": "Timely short-term credit to farmers for agricultural needs post-harvest expenses produce marketing and maintenance of farm assets.",
+    "eligibility": "All farmers individual/joint borrowers who are owner cultivators tenant farmers oral lessees & sharecroppers.",
+    "income_limit": 500000,
+    "occupation": "Farmer / Agriculture Worker",
+    "state": "All India",
+    "benefits": "Up to 4 times of the sum of owned land value and value of input required for agriculture for 1 year with credit limit up to ₹3 Lakh.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Proof",
+      "Bankers Loan Assessment Form (LAF)"
+    ],
+    "application_url": "Identity Proof",
+    "interest_rate": "Address Proof,https://pmkisan.gov.in,4% - 7% p.a.,₹300,000",
+    "max_amount": ""
+  }
+]

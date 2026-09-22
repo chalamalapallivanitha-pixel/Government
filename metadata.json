@@ -1,0 +1,6 @@
+{
+  "name": "NavaSetu",
+  "description": "AI-Powered Government Scheme Discovery, Eligibility Prediction and Application Assistant",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

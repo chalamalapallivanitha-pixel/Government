@@ -1,0 +1,67 @@
+[
+  {
+    "id": "scheme-001",
+    "scheme_name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "description": "Financial assistance of ₹6",
+    "category": "000 per year in three equal installments directly transferred to vulnerable landholder farmers bank accounts.,Agriculture & Farmers Welfare,Small and marginal farmer families having cultivable landholding up to 2 hectares.,300000,All India,₹6,000 direct benefit transfer per annum.,Aadhaar Card",
+    "eligibility": "Land Ownership Record (Khata/Khasra)",
+    "income_limit": 0,
+    "state": "Identity Proof,https://pmkisan.gov.in,Ministry of Agriculture and Farmers Welfare,Central Sector Scheme",
+    "benefits": "",
+    "required_documents": [],
+    "application_url": "",
+    "department": "",
+    "funding_type": ""
+  },
+  {
+    "id": "scheme-002",
+    "scheme_name": "PM Awas Yojana - Gramin (PMAY-G)",
+    "description": "Pucca house with basic amenities to all homeless householders and those living in kutcha and dilapidated houses in rural areas.",
+    "category": "Housing & Urban Development",
+    "eligibility": "Homeless families or families living in kutcha houses listed under SECC database with annual income under ₹3 Lakhs.",
+    "income_limit": 300000,
+    "state": "All India",
+    "benefits": "Financial assistance of ₹1",
+    "required_documents": [
+      "20"
+    ],
+    "application_url": "000 in plain areas and ₹1",
+    "department": "30",
+    "funding_type": "000 in hilly/difficult areas."
+  },
+  {
+    "id": "scheme-003",
+    "scheme_name": "Pradhan Mantri Vishwakarma Yojana",
+    "description": "Comprehensive end-to-end support to traditional artisans and craftspeople through credit support skill training toolkit incentive and market linkages.",
+    "category": "Skill Development & Artisans",
+    "eligibility": "Artisans and craftspeople working in 18 traditional trades (barbers blacksmiths carpenters tailors etc.) age 18 and above.",
+    "income_limit": 500000,
+    "state": "All India",
+    "benefits": "Collateral-free credit support up to ₹3",
+    "required_documents": [
+      "00"
+    ],
+    "application_url": "000 at concessional 5% interest rate + ₹15",
+    "department": "000 toolkit incentive.",
+    "funding_type": "Aadhaar Card, Ration Card, Bank Account Details, Trade Verification Certificate"
+  },
+  {
+    "id": "scheme-004",
+    "scheme_name": "PM Surya Ghar: Muft Bijli Yojana",
+    "description": "Roof-top solar installation subsidy providing up to 300 units of free electricity per month for 1 crore households.",
+    "category": "Energy & Sustainability",
+    "eligibility": "Resident Indian citizens owning a house with a suitable roof for solar panel installation.",
+    "income_limit": 800000,
+    "state": "All India",
+    "benefits": "Up to ₹3 Lakh subsidy for rooftop solar installation with zero down payment option.",
+    "required_documents": [
+      "Aadhaar Card",
+      "Property Ownership Proof",
+      "Electricity Bill",
+      "Bank Account Details"
+    ],
+    "application_url": "https://pmsuryaghar.gov.in",
+    "department": "Ministry of New and Renewable Energy",
+    "funding_type": "Central Sector Scheme"
+  }
+]
