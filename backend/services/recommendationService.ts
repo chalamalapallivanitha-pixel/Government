@@ -81,7 +81,7 @@ export class RecommendationEngine {
 
       if (userCategory !== 'general' && (scholarship.scholarship_name.toLowerCase().includes(userCategory) || scholarship.eligibility.toLowerCase().includes(userCategory))) {
         score += 20;
-        matchReasons.push(`Targeted scholarship for ${user.category.toUpperCase()} category`);
+        matchReasons.push(`Targeted scholarship for ${(user.category || 'Reserved').toUpperCase()} category`);
       }
 
       const finalScore = Math.min(100, Math.max(10, score));

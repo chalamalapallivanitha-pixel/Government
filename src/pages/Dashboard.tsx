@@ -118,7 +118,7 @@ export const Dashboard: React.FC = () => {
             {isSpeaking ? (
               <button
                 onClick={stopSpeaking}
-                className="rounded-xl bg-red-500 px-3.5 py-2 text-xs font-bold text-white transition-all hover:bg-red-400"
+                className="flex gap-2 items-center rounded-xl bg-red-500 px-3.5 py-2 text-xs font-bold text-white transition-all hover:bg-red-400"
               >
                 <VolumeX className="w-4 h-4" />
                 <span>{language === 'te' ? 'ఆపు (Stop)' : 'Stop Voice'}</span>
@@ -126,7 +126,7 @@ export const Dashboard: React.FC = () => {
             ) : (
               <button
                 onClick={() => playDashboardGuide()}
-                className="gradient-button rounded-xl px-4 py-2 text-xs font-bold text-white"
+                className="flex gap-2 items-center gradient-button rounded-xl px-4 py-2 text-xs font-bold text-white"
               >
                 <Volume2 className="w-4 h-4" />
                 <span>{language === 'te' ? 'వాయిస్ గైడెన్స్ వినండి' : 'Listen Guidance'}</span>
@@ -189,7 +189,7 @@ export const Dashboard: React.FC = () => {
             <div className="rounded-xl border border-white/10 bg-white/5 p-3">
               <span className="block font-medium text-slate-500">Annual Income</span>
               <span className="text-sm font-bold text-sky-300">
-                {profile?.annualIncome || (profile as any)?.annual_income ? `₹${Number(profile?.annualIncome || (profile as any)?.annual_income).toLocaleString('en-IN')}` : 'Not set'}
+                {profile?.annualIncome || profile?.annual_income ? `₹${Number(profile?.annualIncome || profile?.annual_income).toLocaleString('en-IN')}` : 'Not set'}
               </span>
             </div>
 

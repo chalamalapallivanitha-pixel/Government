@@ -8,6 +8,7 @@ export interface UserProfile {
   education?: string;
   occupation?: string;
   annualIncome?: number | string;
+  annual_income?: number | string; // backend snake_case alias
   state?: string;
   district?: string;
   category?: string;

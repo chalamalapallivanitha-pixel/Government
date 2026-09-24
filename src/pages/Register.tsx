@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { AlertCircle, ArrowRight, Globe, Lock, Mail, Mic, Shield, Sparkles, User, Volume2 } from 'lucide-react';
+import { AlertCircle, ArrowRight, Globe, Lock, Mail, Mic, Shield, Sparkles, User, Volume2, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage, LanguageCode } from '../context/LanguageContext';
 import { parseVoiceAnswer } from '../utils/voiceAnswerParser';
@@ -103,6 +103,19 @@ export const Register: React.FC = () => {
     e.preventDefault();
     setError('');
 
+    const normalizedName = name.trim();
+    const normalizedEmail = email.trim().toLowerCase();
+
+    if (!normalizedName || !normalizedEmail) {
+      const msg = language === 'te' ? 'దయచేసి పేరు మరియు ఈమెయిల్ నమోదు చేయండి' : 'Please enter your name and email';
+      setError(msg);
+      speakText(msg);
+      return;
+    }
+
+    setName(normalizedName);
+    setEmail(normalizedEmail);
+
     if (password !== confirmPassword) {
       const msg = language === 'te' ? 'పాస్‌వర్డ్‌లు సరిపోలేదు' : 'Passwords do not match';
       setError(msg);
@@ -119,7 +132,7 @@ export const Register: React.FC = () => {
 
     setIsSubmitting(true);
     try {
-      await register(name, email, password);
+      await register(normalizedName, normalizedEmail, password);
 
       const successMsg = language === 'te'
         ? 'ఖాతా విజయవంతంగా సృష్టించబడింది! ఇప్పుడు మీ ప్రొఫైల్ వివరాలను పూర్తి చేయండి.'
@@ -136,8 +149,11 @@ export const Register: React.FC = () => {
   };
 
   return (
-    <div className="flex min-h-[calc(100vh-5rem)] items-center justify-center px-4 py-10 sm:px-6 lg:px-8">
-      <div className="grid w-full max-w-6xl overflow-hidden rounded-[2rem] border border-sky-100 bg-white shadow-[0_30px_70px_-32px_rgba(8,32,72,0.5)] lg:grid-cols-[1.05fr_1fr]">
+    <div className="fixed inset-0 z-[60] flex min-h-screen items-center justify-center overflow-y-auto bg-slate-950/70 px-4 py-8 backdrop-blur-sm sm:px-6 lg:px-8" role="dialog" aria-modal="true" aria-labelledby="register-title">
+      <div className="relative grid w-full max-w-6xl overflow-hidden rounded-[2rem] border border-sky-100 bg-white shadow-[0_30px_70px_-32px_rgba(8,32,72,0.5)] lg:grid-cols-[1.05fr_1fr]">
+        <Link to="/" aria-label="Close registration" className="absolute right-4 top-4 z-20 rounded-full bg-white/90 p-2 text-slate-600 shadow-sm transition hover:bg-white hover:text-slate-900">
+          <X className="h-5 w-5" />
+        </Link>
         <div className="relative overflow-hidden bg-[#081d3a] p-8 text-white sm:p-10">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(94,175,255,0.38),transparent_26%),radial-gradient(circle_at_left,rgba(246,183,60,0.2),transparent_24%)]" />
           <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(7,29,58,0.98)_0%,rgba(16,72,144,0.9)_55%,rgba(19,82,163,0.8)_100%)]" />
@@ -198,7 +214,7 @@ export const Register: React.FC = () => {
           <div className="mb-6 flex items-start justify-between gap-4">
             <div>
               <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-blue-700">Citizen registration</p>
-              <h2 className="mt-2 text-3xl font-black tracking-tight text-slate-900">Create your NavaSetu account</h2>
+              <h2 id="register-title" className="mt-2 text-3xl font-black tracking-tight text-slate-900">Create your NavaSetu account</h2>
             </div>
             <div className="flex items-center gap-2 rounded-full border border-blue-100 bg-blue-50 px-2.5 py-1.5 text-[11px] font-bold text-blue-700">
               <Globe className="h-3.5 w-3.5" />

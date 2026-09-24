@@ -381,10 +381,10 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
   const t = (key: string): string => {
     if (UI_TRANSLATIONS[key] && UI_TRANSLATIONS[key][language]) {
-      return UI_TRANSLATIONS[key][language];
+      return UI_TRANSLATIONS[key][language] as string;
     }
     if (UI_TRANSLATIONS[key] && UI_TRANSLATIONS[key]['en']) {
-      return UI_TRANSLATIONS[key]['en'];
+      return UI_TRANSLATIONS[key]['en'] as string;
     }
     return key;
   };
