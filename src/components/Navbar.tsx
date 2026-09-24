@@ -61,11 +61,11 @@ export const Navbar: React.FC = () => {
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         <div className="flex h-18 items-center justify-between py-2.5">
           <Link to="/" className="group flex items-center space-x-3">
-            <div className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-2xl border border-sky-300/30 bg-white/95 shadow-[0_10px_25px_-15px_rgba(59,130,246,0.7)] transition-shadow group-hover:shadow-[0_16px_32px_-15px_rgba(59,130,246,0.9)]">
+            <div className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-2xl border border-sky-300/30 bg-white shadow-[0_10px_25px_-15px_rgba(59,130,246,0.7)] transition-shadow group-hover:shadow-[0_16px_32px_-15px_rgba(59,130,246,0.9)]">
               <img
-                src="https://tse4.mm.bing.net/th/id/OIP.BrE5Lx_pF-d3uT5ZBU0U8AHaIA?r=0&pid=Api&h=220&P=0"
+                src="https://www.bing.com/th/id/OIP.v3wHRdXdi1Rc9obYeGYfWAHaMk?w=193&h=325&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2"
                 alt="NavaSetu logo"
-                className="h-9 w-9 rounded-full object-cover"
+                className="h-10 w-10 object-contain"
               />
             </div>
             <div>

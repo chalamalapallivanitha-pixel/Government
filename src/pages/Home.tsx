@@ -111,11 +111,13 @@ export const Home: React.FC = () => {
             <div className="max-w-2xl space-y-8">
               <div className="space-y-4">
                 <div className="flex items-center gap-3">
-                  <img
-                    src="https://tse4.mm.bing.net/th/id/OIP.BrE5Lx_pF-d3uT5ZBU0U8AHaIA?r=0&pid=Api&h=220&P=0"
-                    alt="NavaSetu logo"
-                    className="h-10 w-10 rounded-full object-cover ring-2 ring-white/20 shadow-[0_14px_25px_-18px_rgba(0,0,0,0.7)] sm:h-12 sm:w-12"
-                  />
+                  <div className="flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center overflow-hidden rounded-full bg-white ring-2 ring-white/20 shadow-[0_14px_25px_-18px_rgba(0,0,0,0.7)]">
+                    <img
+                      src="https://www.bing.com/th/id/OIP.v3wHRdXdi1Rc9obYeGYfWAHaMk?w=193&h=325&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2"
+                      alt="NavaSetu logo"
+                      className="h-9 w-9 sm:h-11 sm:w-11 object-contain"
+                    />
+                  </div>
                   <span className="text-4xl font-black tracking-tight text-white sm:text-5xl">Nava<span className="text-sky-300">Setu</span></span>
                 </div>
                 <h1 className="max-w-xl text-3xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">

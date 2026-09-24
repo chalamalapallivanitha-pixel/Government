@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { AlertCircle, ArrowRight, Globe, Lock, Mail, Mic, Shield, Sparkles, User, Volume2, X } from 'lucide-react';
+import { AlertCircle, ArrowRight, Globe, Landmark, Lock, Mail, Mic, Shield, Sparkles, User, Volume2, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage, LanguageCode } from '../context/LanguageContext';
 import { parseVoiceAnswer } from '../utils/voiceAnswerParser';
@@ -160,8 +160,12 @@ export const Register: React.FC = () => {
 
           <div className="relative z-10 flex h-full flex-col justify-between gap-8">
             <div className="flex items-center gap-3">
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/10 ring-1 ring-white/10">
-                <img src="/assets/ashoka-emblem.png" alt="NavaSetu emblem" className="h-8 w-8 object-contain" />
+              <div className="flex h-12 w-12 items-center justify-center overflow-hidden rounded-2xl bg-white ring-1 ring-white/10">
+                <img
+                  src="https://www.bing.com/th/id/OIP.v3wHRdXdi1Rc9obYeGYfWAHaMk?w=193&h=325&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2"
+                  alt="NavaSetu logo"
+                  className="h-10 w-10 object-contain"
+                />
               </div>
               <div>
                 <div className="text-2xl font-black tracking-tight">Nava<span className="text-sky-300">Setu</span></div>
