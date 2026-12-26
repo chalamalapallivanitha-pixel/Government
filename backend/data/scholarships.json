@@ -1,0 +1,47 @@
+[
+  {
+    "id": "scholarship-001",
+    "scholarship_name": "Post Matric Scholarship for SC/ST/OBC Students",
+    "description": "Financial support to scheduled caste scheduled tribe and other backward class students studying at post-secondary or post-matriculation stage.",
+    "eligibility": "SC/ST/OBC category students pursuing Post-Matric/Higher education with annual family income up to ₹2.5 Lakhs.",
+    "income_limit": 250000,
+    "education": "Post-Matric (Class 11 to PhD)",
+    "state": "All India",
+    "benefits": "Full tuition fee waiver + monthly maintenance allowance up to ₹1",
+    "required_documents": [
+      "200/month."
+    ],
+    "application_url": "Caste Certificate, Income Certificate, Mark Sheet of Last Examination, Aadhaar Card, Bank Account Passbook",
+    "deadline": "https://scholarships.gov.in"
+  },
+  {
+    "id": "scholarship-002",
+    "scholarship_name": "Central Sector Scheme of Scholarships for College and University Students",
+    "description": "Merit-cum-means scholarship for meritorious students from low income families to meet part of their day-to-day expenses while pursuing higher studies.",
+    "eligibility": "Students above 80th percentile in Class 12 board examination with annual family income under ₹4.5 Lakhs.",
+    "income_limit": 450000,
+    "education": "Undergraduate / Postgraduate",
+    "state": "All India",
+    "benefits": "₹12",
+    "required_documents": [
+      "000 per annum at Graduation level for first 3 years and ₹20"
+    ],
+    "application_url": "000 per annum at Post-Graduation level.",
+    "deadline": "Class 12 Marksheet, Income Certificate, College Admission Proof, Aadhaar Card, Bank Passbook"
+  },
+  {
+    "id": "scholarship-003",
+    "scholarship_name": "Pragati Scholarship Scheme for Girl Students (Technical Degree/Diploma)",
+    "description": "AICTE initiative to empower young women by providing assistance to pursue technical education.",
+    "eligibility": "Girl students admitted to 1st year degree/diploma technical courses in AICTE approved institutions with family income up to ₹8 Lakhs.",
+    "income_limit": 800000,
+    "education": "B.Tech / BE / Diploma in Engineering",
+    "state": "All India",
+    "benefits": "₹50",
+    "required_documents": [
+      "000 per annum towards college fee computer books and stationeries."
+    ],
+    "application_url": "Class 10/12 Marksheet, Admission Allotment Letter, Annual Family Income Certificate, Aadhaar Card",
+    "deadline": "https://aicte-pragati-saksham-gov.in"
+  }
+]
